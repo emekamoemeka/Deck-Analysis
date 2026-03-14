@@ -1,0 +1,101 @@
+rank,frequency,deck,avg_elixir,battle_type_example,source_player_example,side_example
+1,884,Goblin Barrel | Rascals | Dart Goblin | The Log | Princess | Vines | Electro Spirit | Knight,2.88,trail,#C0G20PR2,opponent
+2,97,Cannon | Musketeer | Ice Golem | Hog Rider | Fireball | Ice Spirit | Skeletons | The Log,2.62,riverRacePvP,#99G0G0Q,opponent
+3,86,Fireball | Goblin Drill | Rocket | P.E.K.K.A | Rage | Inferno Tower | Goblin Barrel | Royal Delivery,4.25,trail,#C8LYVGPJY,opponent
+4,59,Goblin Barrel | Goblin Demolisher | Knight | Vines | Rascals | Furnace | The Log | Tombstone,3.38,trail,#C0G20PR2,team
+5,58,Tesla | Goblin Barrel | Minion Horde | Arrows | Sparky | Clone | Skeleton Army | Giant Skeleton,4.12,PvP,#VPL0JYP,opponent
+6,48,Golem | Goblin Barrel | Baby Dragon | Electro Wizard | Vines | Furnace | Electro Spirit | The Log,3.62,trail,#C0G20PR2,team
+7,40,Goblin Drill | Goblin Barrel | Inferno Tower | Rocket | Royal Delivery | Giant Snowball | P.E.K.K.A | Fireball,4.25,trail,#C0G20PR2,opponent
+8,35,Knight | Dart Goblin | Princess | Goblin Barrel | Ice Spirit | Suspicious Bush | Vines | Furnace,2.75,trail,#C0G20PR2,opponent
+9,35,Goblin Barrel | Knight | Dart Goblin | The Log | Princess | Suspicious Bush | Electro Spirit | Vines,2.5,trail,#28GPLLCGV,opponent
+10,32,Mega Knight | Wall Breakers | Archer Queen | Prince | Arrows | Bandit | Goblin Gang | Bats,3.75,PvP,#VPL0JYP,opponent
+11,32,Inferno Dragon | Valkyrie | Balloon | Mega Minion | Tombstone | Arrows | Lava Hound | Lightning,4.38,PvP,#VPL0JYP,opponent
+12,32,Ice Spirit | Electro Spirit | The Log | Fireball | Furnace | Knight | Barbarian Hut | X-Bow,3.38,trail,#82J2GVYR,team
+13,31,Poison | The Log | Musketeer | Electro Wizard | Tombstone | Night Witch | Royal Giant | Knight,3.75,trail,#C0G20PR2,opponent
+14,31,Lumberjack | Firecracker | Barbarian Barrel | P.E.K.K.A | Vines | Ice Wizard | Tornado | Balloon,3.75,PvP,#LL8Y899CR,opponent
+15,31,Valkyrie | Lumberjack | Golden Knight | Elite Barbarians | Minions | Hog Rider | Mother Witch | Mini P.E.K.K.A,4.12,PvP,#LL8Y899CR,opponent
+16,31,Musketeer | Cannon | Fireball | Knight | The Log | Skeletons | Ice Spirit | Hog Rider,2.75,PvP,#LL8Y899CR,opponent
+17,31,Archers | Witch | Skeleton King | Mini P.E.K.K.A | Skeleton Army | Princess | Mega Knight | Goblin Barrel,4.0,boatBattle,#LL8Y899CR,opponent
+18,31,Royal Giant | Furnace | Musketeer | Archer Queen | Witch | Guards | Mega Knight | Inferno Tower,4.88,PvP,#LL8Y899CR,opponent
+19,31,Mega Knight | Furnace | Mighty Miner | Firecracker | Wall Breakers | Arrows | Goblin Gang | Skeleton Barrel,3.62,pathOfLegend,#LL8Y899CR,opponent
+20,31,Minions | Skeleton Army | Lightning | Balloon | Fire Spirit | Lava Hound | Tombstone | Arrows,3.88,PvP,#VPL0JYP,opponent
+21,31,Barbarian Hut | Royal Delivery | Dart Goblin | Electro Spirit | Zappies | Vines | Witch | Goblin Demolisher,3.62,trail,#28R00YRYU,opponent
+22,30,Firecracker | Bats | Skeletons | Mini P.E.K.K.A | The Log | Earthquake | Ice Golem | Hog Rider,2.62,PvP,#LL8Y899CR,team
+23,30,Mega Knight | Witch | Inferno Tower | Arrows | Hog Rider | Firecracker | Sparky | Minions,4.5,pathOfLegend,#LL8Y899CR,opponent
+24,30,Witch | Inferno Dragon | Archer Queen | The Log | Fireball | Minions | Golem | Tombstone,4.25,PvP,#VPL0JYP,opponent
+25,30,Knight | Zap | Mini P.E.K.K.A | Tornado | Ice Wizard | Minions | Hog Rider | Fireball,3.25,PvP,#VPL0JYP,opponent
+26,30,Executioner | Mortar | Knight | Minions | Hog Rider | Bowler | Arrows | Freeze,3.88,PvP,#U0U0R02VU,team
+27,29,The Log | Goblin Barrel | Night Witch | Mega Knight | Tombstone | Wizard | Vines | Giant Snowball,3.62,trail,#UUPLU0P2Y,opponent
+28,29,Giant | Knight | Musketeer | Fireball | The Log | Baby Dragon | Electro Spirit | Tombstone,3.25,trail,#UUPLU0P2Y,opponent
+29,29,Royal Hogs | Cannon | Musketeer | Knight | The Log | Ice Spirit | Fireball | Skeletons,2.88,PvP,#VPL0JYP,opponent
+30,29,Hunter | Suspicious Bush | Dart Goblin | The Log | Giant Snowball | X-Bow | Wizard | Golem,4.0,trail,#C8LYVGPJY,opponent
+31,28,Valkyrie | Lumberjack | Mega Minion | Tombstone | Balloon | Electro Wizard | Zap | Arrows,3.5,PvP,#UUPLU0P2Y,opponent
+32,28,Executioner | Witch | Poison | Vines | Graveyard | Electro Spirit | The Log | Berserker,3.38,trail,#28GPLLCGV,opponent
+33,27,Bats | Wizard | Giant | Bomber | Rage | Bandit | Fireball | Minion Horde,3.5,PvP,#VPL0JYP,opponent
+34,27,Mega Knight | Firecracker | Zap | Tesla | Skeleton Army | Mega Minion | Hog Rider | Princess,3.62,PvP,#VPL0JYP,opponent
+35,27,Goblin Drill | Witch | Barbarian Hut | Poison | Dart Goblin | Goblin Hut | The Log | Tombstone,3.88,trail,#C8LYVGPJY,opponent
+36,26,Graveyard | Poison | Baby Dragon | Royal Delivery | Barbarian Hut | Ice Wizard | Vines | Knight,3.88,trail,#C0G20PR2,opponent
+37,26,Royal Hogs | Royal Ghost | Ice Golem | Three Musketeers | Skeletons | Hunter | Barbarian Barrel | Heal Spirit,3.38,PvP,#VPL0JYP,opponent
+38,26,Goblin Barrel | Goblin Demolisher | Furnace | The Log | Princess | Suspicious Bush | Electro Spirit | Poison,2.88,trail,#20QUJJJ08G,opponent
+39,26,Valkyrie | Executioner | Electro Wizard | Ram Rider | Zap | Goblin Gang | Inferno Tower | The Log,3.75,pathOfLegend,#P0C0L2Q8,team
+40,25,Mother Witch | Electro Wizard | Baby Dragon | Mega Knight | Musketeer | Goblin Barrel | Poison | Barbarian Hut,4.5,trail,#UUPLU0P2Y,opponent
+41,25,Golem | Princess | Dart Goblin | Baby Dragon | Night Witch | Royal Delivery | Ice Wizard | Vines,3.88,trail,#LPGPV99YV,team
+42,24,Barbarian Hut | Golem | Dart Goblin | The Log | Poison | Vines | Witch | Furnace,4.38,trail,#UUPLU0P2Y,opponent
+43,24,Royal Ghost | Wizard | Mega Minion | P.E.K.K.A | Hog Rider | Zap | Skeletons | Arrows,3.5,PvP,#LL8Y899CR,opponent
+44,24,Golem | Goblin Demolisher | Night Witch | Electro Wizard | Poison | Vines | The Log | Furnace,4.12,trail,#LL8Y899CR,opponent
+45,24,Goblin Drill | Tesla | Magic Archer | Goblins | Poison | Tornado | Knight | The Log,3.25,pathOfLegend,#LL8Y899CR,opponent
+46,24,Firecracker | Mega Knight | Valkyrie | Knight | Arrows | Hog Rider | Witch | Skeleton Army,4.0,PvP,#VPL0JYP,opponent
+47,24,Electro Spirit | Giant Snowball | Goblin Demolisher | Berserker | Ice Spirit | Poison | Suspicious Bush | The Log,2.25,trail,#9YU0GQJL8,team
+48,23,Skeleton Barrel | Skeleton Army | Skeleton King | Dart Goblin | Vines | Mother Witch | Fire Spirit | Suspicious Bush,2.88,pathOfLegend,#C0G20PR2,opponent
+49,23,Valkyrie | Goblin Barrel | Musketeer | Mini P.E.K.K.A | Princess | Skeleton Army | Baby Dragon | Mirror,3.57,PvP,#GYY8VV8J,team
+50,22,Monk | Skeleton Dragons | Hunter | Electro Dragon | Goblin Hut | Archers | Three Musketeers | Golden Knight,4.75,boatBattle,#C0G20PR2,team
+51,22,Goblin Barrel | Tombstone | Ice Spirit | Suspicious Bush | Vines | Rocket | P.E.K.K.A | The Log,3.38,trail,#UUPLU0P2Y,team
+52,22,Goblin Cage | Royal Giant | Mega Minion | Golden Knight | Bomber | Electro Spirit | The Log | Lightning,3.5,PvP,#LL8Y899CR,opponent
+53,22,Electro Wizard | Baby Dragon | Dart Goblin | The Log | Musketeer | Vines | Furnace | X-Bow,3.75,trail,#8GVUR2P2P,opponent
+54,22,Goblin Demolisher | Rascals | Dart Goblin | Poison | The Log | Barbarian Hut | Ice Spirit | Knight,3.5,trail,#L9URPGL0,team
+55,22,Valkyrie | Lumberjack | Wizard | Princess | Miner | Prince | Electro Wizard | Fireball,4.0,trail,#9RG0U08LU,team
+56,21,Witch | Mega Knight | Magic Archer | Fireball | Electro Dragon | Bowler | Mirror | Hog Rider,4.86,trail,#PPYQJGG9U,team
+57,21,Goblin Barrel | Goblin Demolisher | Dart Goblin | The Log | Witch | Poison | X-Bow | Mega Knight,4.25,trail,#2JR2RPYVJ,team
+58,21,Royal Recruits | Royal Hogs | Golden Knight | Zappies | Goblin Cage | Arrows | Barbarian Barrel | Flying Machine,4.12,PvP,#G8QVLU9Q,opponent
+59,21,Mega Knight | Valkyrie | Wizard | Archers | Witch | Hog Rider | Bats | Arrows,4.12,PvP,#2RJ9RG09J,team
+60,20,Goblin Barrel | Skeleton Army | Valkyrie | The Log | Dart Goblin | Wall Breakers | Ice Spirit | Cannon,2.62,PvP,#LL8Y899CR,opponent
+61,20,Princess | Vines | Rascals | The Log | Ice Spirit | Goblin Barrel | Goblin Demolisher | Dart Goblin,3.0,trail,#28GPLLCGV,opponent
+62,20,Firecracker | Royal Hogs | Musketeer | Skeletons | Fire Spirit | Tesla | Earthquake | The Log,2.88,PvP,#VPL0JYP,opponent
+63,20,Barbarian Hut | Tombstone | Goblin Hut | The Log | Witch | Zappies | Knight | Rocket,4.12,friendly,#8U9GJ9QL,team
+64,20,Archers | Goblin Giant | Little Prince | Goblins | Fisherman | Bowler | Lightning | Rage,3.75,PvP,#8VPUVP8J,team
+65,20,Goblin Barrel | Rascals | Dart Goblin | Tombstone | P.E.K.K.A | Vines | Witch | Knight,4.0,trail,#URVG2QYGY,team
+66,20,P.E.K.K.A | Furnace | The Log | Poison | Night Witch | Ram Rider | Vines | Electro Wizard,4.12,trail,#9PCQLC2PY,team
+67,19,Lumberjack | P.E.K.K.A | Wizard | Goblin Curse | Vines | Electro Wizard | Prince | Arrows,4.12,PvP,#VPL0JYP,team
+68,19,Goblin Barrel | Archers | Knight | Skeleton Barrel | Ice Spirit | Ice Wizard | Royal Delivery | The Log,2.62,pathOfLegend,#LY0VUU9U,team
+69,19,Electro Spirit | Berserker | Knight | Vines | Rage | Musketeer | X-Bow | Fireball,3.12,trail,#PCLRQPLPY,team
+70,18,Royal Hogs | Skeleton Army | Skeleton King | Magic Archer | Tesla | Minions | Arrows | Dark Prince,3.75,PvP,#LL8Y899CR,opponent
+71,18,Witch | Knight | Rage | Vines | Royal Delivery | Dart Goblin | Giant | Graveyard,3.62,trail,#C8LYVGPJY,opponent
+72,18,Wall Breakers | Cannon | Mighty Miner | Miner | Furnace | Arrows | Skeleton Army | Hog Rider,3.25,PvP,#8Q2GGGJ,team
+73,18,Firecracker | Mega Knight | Spear Goblins | Goblin Gang | Goblin Barrel | Mini P.E.K.K.A | Cannon | Wall Breakers,3.38,pathOfLegend,#8QY2CJYJ,team
+74,18,Skeleton Barrel | Skeleton Army | Goblins | Skeleton King | Mother Witch | Suspicious Bush | Dart Goblin | Vines,3.0,PvP,#PG0PY2VU9,team
+75,18,Witch | Mega Knight | Mini P.E.K.K.A | Firecracker | Prince | Arrows | Bandit | Magic Archer,4.25,PvP,#PVY9P0C0U,team
+76,17,Furnace | Electro Spirit | Giant Snowball | Tombstone | Executioner | Rune Giant | Rage | Goblin Hut,3.12,friendly,#CVGLCV8VJ,opponent
+77,17,Mega Knight | Barbarians | Monk | Wizard | P.E.K.K.A | Electro Wizard | Lightning | Arrows,5.25,pathOfLegend,#LL8Y899CR,opponent
+78,17,Poison | P.E.K.K.A | Goblin Demolisher | The Log | Musketeer | Wizard | Barbarian Hut | Knight,4.38,trail,#C8LYVGPJY,opponent
+79,17,Archers | Tesla | Knight | Fireball | X-Bow | Skeletons | Electro Spirit | The Log,3.0,PvP,#VRJ9Y0U0Q,opponent
+80,17,Royal Giant | Hunter | Royal Ghost | Skeletons | Electro Spirit | Lightning | Fisherman | The Log,3.25,trail,#VRJ9Y0U0Q,team
+81,17,Goblin Barrel | Rascals | Dart Goblin | The Log | Princess | Vines | Poison | Knight,3.25,trail,#LYLGLQ9QC,team
+82,17,Firecracker | Tesla | Knight | Hog Rider | Royal Delivery | Earthquake | The Log | Skeletons,2.88,PvP,#PR2JQUQ99,team
+83,17,Dart Goblin | Wall Breakers | Monk | Goblin Barrel | Ice Spirit | Dark Prince | Cannon Cart | The Log,3.12,pathOfLegend,#CCCCLYLV2,team
+84,17,The Log | Electro Wizard | Dart Goblin | Poison | Goblin Barrel | Vines | Golem | Knight,3.75,trail,#V0V8RCUGJ,team
+85,17,Giant Snowball | Witch | Boss Bandit | Goblins | Firecracker | Bowler | Hog Rider | Barbarian Barrel,3.62,PvP,#VQ2J882LR,team
+86,17,Mega Knight | Dart Goblin | Mini P.E.K.K.A | Musketeer | Knight | Zap | Witch | P.E.K.K.A,4.38,PvP,#YLVLVY8Y,team
+87,16,Rage | X-Bow | Dart Goblin | Goblin Demolisher | Electro Wizard | Vines | Executioner | Knight,3.75,trail,#C0G20PR2,opponent
+88,16,Royal Giant | Rascals | Dart Goblin | The Log | Vines | Inferno Tower | Electro Spirit | Fisherman,3.5,trail,#CVGLCV8VJ,opponent
+89,16,Goblin Demolisher | X-Bow | Dart Goblin | The Log | Golem | Vines | Witch | Knight,4.25,trail,#UUPLU0P2Y,opponent
+90,16,Archers | Royal Recruits | Mini P.E.K.K.A | Barbarian Barrel | Fireball | Vines | Flying Machine | Goblin Cage,3.88,PvP,#9R08JYYUV,team
+91,16,Electro Wizard | Golem | The Log | Rage | Tombstone | Poison | Zappies | Goblin Barrel,3.75,friendly,#GJG8GJ9YG,team
+92,16,Goblin Hut | Furnace | Dart Goblin | Vines | Goblin Demolisher | Electro Wizard | Executioner | Barbarian Hut,4.12,trail,#VVPC2UQ08,team
+93,15,Goblin Demolisher | Knight | Baby Dragon | The Log | Furnace | Vines | Rocket | Witch,3.88,trail,#C0G20PR2,opponent
+94,15,P.E.K.K.A | Goblin Barrel | Goblin Drill | Giant Snowball | Inferno Tower | Vines | Rocket | The Log,4.0,trail,#UUPLU0P2Y,opponent
+95,15,Musketeer | Electro Wizard | Vines | The Log | Rascals | Mega Knight | Ice Spirit | Suspicious Bush,3.5,trail,#28GPLLCGV,opponent
+96,15,Golem | Witch | Dart Goblin | The Log | Goblin Barrel | X-Bow | Electro Spirit | Knight,3.88,trail,#C8LYVGPJY,opponent
+97,15,Royal Giant | Royal Ghost | Hunter | Fisherman | Fireball | Skeletons | Electro Spirit | Barbarian Barrel,3.0,pathOfLegend,#9R08JYYUV,team
+98,15,Mega Knight | Skeleton Barrel | Ice Spirit | Skeletons | Goblin Hut | Barbarian Barrel | Dart Goblin | The Log,2.88,PvP,#2P8V8YUY,team
+99,15,Goblin Cage | Giant | Baby Dragon | Dark Prince | Goblin Barrel | Freeze | Witch | Electro Spirit,3.75,PvP,#VJPQYRLUV,team
+100,15,Goblin Barrel | Rascals | Dart Goblin | The Log | Suspicious Bush | Royal Delivery | Electro Spirit | Knight,2.75,trail,#9CVYCY,team

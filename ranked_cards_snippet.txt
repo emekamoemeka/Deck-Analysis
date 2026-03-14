@@ -1,0 +1,110 @@
+          <li class="card-item"><span class="name">#1 The Log</span><span class="value">49x</span></li>
+          <li class="card-item"><span class="name">#2 Vines</span><span class="value">33x</span></li>
+          <li class="card-item"><span class="name">#3 Knight</span><span class="value">31x</span></li>
+          <li class="card-item"><span class="name">#4 Dart Goblin</span><span class="value">28x</span></li>
+          <li class="card-item"><span class="name">#5 Goblin Barrel</span><span class="value">28x</span></li>
+          <li class="card-item"><span class="name">#6 Witch</span><span class="value">22x</span></li>
+          <li class="card-item"><span class="name">#7 Electro Spirit</span><span class="value">19x</span></li>
+          <li class="card-item"><span class="name">#8 Mega Knight</span><span class="value">18x</span></li>
+          <li class="card-item"><span class="name">#9 Arrows</span><span class="value">17x</span></li>
+          <li class="card-item"><span class="name">#10 Poison</span><span class="value">17x</span></li>
+          <li class="card-item"><span class="name">#11 Electro Wizard</span><span class="value">16x</span></li>
+          <li class="card-item"><span class="name">#12 Fireball</span><span class="value">16x</span></li>
+          <li class="card-item"><span class="name">#13 Furnace</span><span class="value">15x</span></li>
+          <li class="card-item"><span class="name">#14 Hog Rider</span><span class="value">15x</span></li>
+          <li class="card-item"><span class="name">#15 Ice Spirit</span><span class="value">14x</span></li>
+          <li class="card-item"><span class="name">#16 Musketeer</span><span class="value">14x</span></li>
+          <li class="card-item"><span class="name">#17 Tombstone</span><span class="value">14x</span></li>
+          <li class="card-item"><span class="name">#18 Goblin Demolisher</span><span class="value">13x</span></li>
+          <li class="card-item"><span class="name">#19 P.E.K.K.A</span><span class="value">12x</span></li>
+          <li class="card-item"><span class="name">#20 Skeletons</span><span class="value">12x</span></li>
+          <li class="card-item"><span class="name">#21 Firecracker</span><span class="value">11x</span></li>
+          <li class="card-item"><span class="name">#22 Princess</span><span class="value">11x</span></li>
+          <li class="card-item"><span class="name">#23 Skeleton Army</span><span class="value">11x</span></li>
+          <li class="card-item"><span class="name">#24 Barbarian Hut</span><span class="value">10x</span></li>
+          <li class="card-item"><span class="name">#25 Golem</span><span class="value">10x</span></li>
+          <li class="card-item"><span class="name">#26 Suspicious Bush</span><span class="value">10x</span></li>
+          <li class="card-item"><span class="name">#27 Baby Dragon</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#28 Mini P.E.K.K.A</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#29 Rascals</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#30 Royal Delivery</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#31 Valkyrie</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#32 Wizard</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#33 X-Bow</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#34 Rage</span><span class="value">8x</span></li>
+          <li class="card-item"><span class="name">#35 Archers</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#36 Barbarian Barrel</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#37 Giant Snowball</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#38 Inferno Tower</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#39 Minions</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#40 Tesla</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#41 Cannon</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#42 Executioner</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#43 Goblin Hut</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#44 Lightning</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#45 Rocket</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#46 Royal Giant</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#47 Wall Breakers</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#48 Zap</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#49 Goblin Drill</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#50 Hunter</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#51 Ice Wizard</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#52 Lumberjack</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#53 Mega Minion</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#54 Night Witch</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#55 Royal Hogs</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#56 Skeleton Barrel</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#57 Balloon</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#58 Bats</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#59 Bowler</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#60 Fisherman</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#61 Giant</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#62 Goblin Cage</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#63 Goblin Gang</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#64 Goblins</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#65 Golden Knight</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#66 Magic Archer</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#67 Mother Witch</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#68 Prince</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#69 Royal Ghost</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#70 Skeleton King</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#71 Zappies</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#72 Archer Queen</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#73 Bandit</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#74 Berserker</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#75 Dark Prince</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#76 Earthquake</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#77 Fire Spirit</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#78 Graveyard</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#79 Ice Golem</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#80 Monk</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#81 Tornado</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#82 Bomber</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#83 Electro Dragon</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#84 Flying Machine</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#85 Freeze</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#86 Inferno Dragon</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#87 Lava Hound</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#88 Mighty Miner</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#89 Miner</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#90 Minion Horde</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#91 Mirror</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#92 Ram Rider</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#93 Royal Recruits</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#94 Sparky</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#95 Three Musketeers</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#96 Barbarians</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#97 Boss Bandit</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#98 Cannon Cart</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#99 Clone</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#100 Elite Barbarians</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#101 Giant Skeleton</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#102 Goblin Curse</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#103 Goblin Giant</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#104 Guards</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#105 Heal Spirit</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#106 Little Prince</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#107 Mortar</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#108 Rune Giant</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#109 Skeleton Dragons</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#110 Spear Goblins</span><span class="value">1x</span></li>

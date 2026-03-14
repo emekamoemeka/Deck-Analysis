@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deck Analysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-black: #050607;
+      --bg-deep: #050607;
+      --panel: rgba(255, 255, 255, 0.02);
+      --panel-soft: rgba(255, 255, 255, 0.01);
+      --text: #e9ffe9;
+      --muted: #a9d9ad;
+      --accent: #00ff99;
+      --accent-soft: #9fffa5;
+      --line: rgba(57, 255, 114, 0.35);
+      --shadow: 0 16px 44px rgba(0, 0, 0, 0.65);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      font-family: "Roboto Mono", "Courier New", monospace;
+      font-size: 22px;
+      line-height: 1.4;
+      background: linear-gradient(160deg, var(--bg-black) 0%, var(--bg-deep) 100%);
+      overflow-x: hidden;
+    }
+
+    .scan {
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 255, 120, 0.02), rgba(0, 255, 120, 0) 20%, rgba(0, 255, 120, 0.02));
+      animation: scan 12s linear infinite;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .wrap {
+      width: min(1100px, 96vw);
+      margin: 36px auto 42px;
+      position: relative;
+      z-index: 1;
+      animation: rise 620ms ease-out;
+    }
+
+    .hero {
+      background: linear-gradient(170deg, var(--panel), var(--panel-soft));
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 12px;
+      border-bottom: 2px solid rgba(0, 255, 120, 0.3);
+      box-shadow: none;
+      padding: 22px clamp(18px, 3vw, 24px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: none;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 0 16px rgba(0, 255, 120, 0.65);
+      flex-shrink: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Roboto Mono", "Courier New", monospace;
+      font-size: clamp(2.65rem, 6vw, 4.5rem);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: var(--accent);
+      text-shadow: 0 0 20px rgba(0, 255, 120, 0.3), 0 0 40px rgba(0, 255, 120, 0.1);
+    }
+
+    .subtitle {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: clamp(1.28rem, 2.8vw, 1.7rem);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .header-meta {
+      margin-top: 10px;
+      color: #9ef09e;
+      font-size: 1.18rem;
+      opacity: 0.65;
+    }
+
+    .badge-row {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 12px;
+      padding: 9px 16px;
+      font-weight: 700;
+      font-size: 1.08rem;
+      letter-spacing: 0.03em;
+      border: 1px solid var(--accent);
+      background: #111;
+      color: var(--accent-soft);
+    }
+
+    .layout {
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .panel {
+      background: linear-gradient(170deg, var(--panel), var(--panel-soft));
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      box-shadow: none;
+      padding: 22px;
+      backdrop-filter: none;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-size: clamp(2rem, 3.8vw, 3.1rem);
+      color: var(--accent-soft);
+      font-family: "Roboto Mono", "Courier New", monospace;
+      text-shadow: 0 0 12px rgba(0, 255, 120, 0.2);
+    }
+
+    .card-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 520px;
+      overflow-y: auto;
+      padding: 0 8px 0 0;
+      margin: 0;
+      list-style: none;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(0, 255, 153, 0.7) rgba(255, 255, 255, 0.05);
+    }
+
+    .card-list::-webkit-scrollbar {
+      width: 10px;
+    }
+
+    .card-list::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 999px;
+    }
+
+    .card-list::-webkit-scrollbar-thumb {
+      background: rgba(0, 255, 153, 0.7);
+      border-radius: 999px;
+      border: 2px solid rgba(0, 0, 0, 0.25);
+    }
+
+    .deck-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 12px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .card-item,
+    .deck-card {
+      border: 1px solid rgba(57, 255, 114, 0.22);
+      border-radius: 10px;
+      background: rgba(7, 14, 9, 0.84);
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      transition: transform 160ms ease, box-shadow 160ms ease;
+    }
+
+    .deck-card {
+      justify-content: center;
+      align-items: center;
+      aspect-ratio: 0.72 / 1;
+      min-height: 150px;
+      border-radius: 14px;
+      border: 1px solid rgba(0, 255, 153, 0.45);
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+      background: linear-gradient(165deg, rgba(10, 23, 13, 0.95), rgba(5, 11, 7, 0.95));
+    }
+
+    .deck-card .name {
+      font-size: 2rem;
+      line-height: 1;
+      color: var(--accent-soft);
+      text-shadow: 0 0 12px rgba(0, 255, 153, 0.25);
+    }
+
+    .card-item:hover,
+    .deck-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    }
+
+    .name {
+      font-weight: 700;
+      font-size: 1.22rem;
+      letter-spacing: 0.02em;
+    }
+
+    .value {
+      color: var(--accent-soft);
+      font-weight: 700;
+      font-size: 1.08rem;
+      white-space: nowrap;
+    }
+
+    .archetype-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+    }
+
+    .archetype {
+      border: 1px solid rgba(57, 255, 114, 0.22);
+      border-radius: 10px;
+      padding: 14px;
+      background: rgba(7, 14, 9, 0.84);
+      transition: border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease, transform 180ms ease;
+    }
+
+    .archetype:hover {
+      border-color: rgba(0, 255, 153, 0.62);
+      background: rgba(11, 24, 14, 0.9);
+      box-shadow: 0 0 14px rgba(0, 255, 120, 0.24);
+      transform: translateY(-1px);
+    }
+
+    .archetype h3 {
+      margin: 0;
+      font-size: 1.3rem;
+      color: var(--accent-soft);
+      letter-spacing: 0.03em;
+    }
+
+    .archetype p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 1.35;
+    }
+
+    .best-deck-title {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.03em;
+    }
+
+    .deck-meta {
+      margin-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 1.14rem;
+      font-weight: 600;
+    }
+
+    .footer-note {
+      margin-top: 15px;
+      color: var(--muted);
+      font-size: 1rem;
+      text-align: right;
+    }
+
+    @media (max-width: 680px) {
+      body {
+        font-size: 18px;
+      }
+
+      .name {
+        font-size: 1.1rem;
+      }
+
+      .value {
+        font-size: 0.96rem;
+      }
+    }
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes scan {
+      0% {
+        transform: translateY(-15%);
+      }
+      50% {
+        transform: translateY(15%);
+      }
+      100% {
+        transform: translateY(-15%);
+      }
+    }
+
+    .best-deck-panel {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="scan" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <h1>Deck Analysis</h1>
+      </div>
+      <p class="subtitle">Performance snapshot from your top 100 liked decks.</p>
+      <div class="header-meta">local debug • stealth mode</div>
+    </section>
+
+    <section class="layout">
+      <article class="panel">
+        <h2>Card Rankings</h2>
+        <ul class="card-list">
+          <li class="card-item"><span class="name">#1 The Log</span><span class="value">49x</span></li>
+          <li class="card-item"><span class="name">#2 Vines</span><span class="value">33x</span></li>
+          <li class="card-item"><span class="name">#3 Knight</span><span class="value">31x</span></li>
+          <li class="card-item"><span class="name">#4 Dart Goblin</span><span class="value">28x</span></li>
+          <li class="card-item"><span class="name">#5 Goblin Barrel</span><span class="value">28x</span></li>
+          <li class="card-item"><span class="name">#6 Witch</span><span class="value">22x</span></li>
+          <li class="card-item"><span class="name">#7 Electro Spirit</span><span class="value">19x</span></li>
+          <li class="card-item"><span class="name">#8 Mega Knight</span><span class="value">18x</span></li>
+          <li class="card-item"><span class="name">#9 Arrows</span><span class="value">17x</span></li>
+          <li class="card-item"><span class="name">#10 Poison</span><span class="value">17x</span></li>
+          <li class="card-item"><span class="name">#11 Electro Wizard</span><span class="value">16x</span></li>
+          <li class="card-item"><span class="name">#12 Fireball</span><span class="value">16x</span></li>
+          <li class="card-item"><span class="name">#13 Furnace</span><span class="value">15x</span></li>
+          <li class="card-item"><span class="name">#14 Hog Rider</span><span class="value">15x</span></li>
+          <li class="card-item"><span class="name">#15 Ice Spirit</span><span class="value">14x</span></li>
+          <li class="card-item"><span class="name">#16 Musketeer</span><span class="value">14x</span></li>
+          <li class="card-item"><span class="name">#17 Tombstone</span><span class="value">14x</span></li>
+          <li class="card-item"><span class="name">#18 Goblin Demolisher</span><span class="value">13x</span></li>
+          <li class="card-item"><span class="name">#19 P.E.K.K.A</span><span class="value">12x</span></li>
+          <li class="card-item"><span class="name">#20 Skeletons</span><span class="value">12x</span></li>
+          <li class="card-item"><span class="name">#21 Firecracker</span><span class="value">11x</span></li>
+          <li class="card-item"><span class="name">#22 Princess</span><span class="value">11x</span></li>
+          <li class="card-item"><span class="name">#23 Skeleton Army</span><span class="value">11x</span></li>
+          <li class="card-item"><span class="name">#24 Barbarian Hut</span><span class="value">10x</span></li>
+          <li class="card-item"><span class="name">#25 Golem</span><span class="value">10x</span></li>
+          <li class="card-item"><span class="name">#26 Suspicious Bush</span><span class="value">10x</span></li>
+          <li class="card-item"><span class="name">#27 Baby Dragon</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#28 Mini P.E.K.K.A</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#29 Rascals</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#30 Royal Delivery</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#31 Valkyrie</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#32 Wizard</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#33 X-Bow</span><span class="value">9x</span></li>
+          <li class="card-item"><span class="name">#34 Rage</span><span class="value">8x</span></li>
+          <li class="card-item"><span class="name">#35 Archers</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#36 Barbarian Barrel</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#37 Giant Snowball</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#38 Inferno Tower</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#39 Minions</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#40 Tesla</span><span class="value">7x</span></li>
+          <li class="card-item"><span class="name">#41 Cannon</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#42 Executioner</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#43 Goblin Hut</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#44 Lightning</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#45 Rocket</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#46 Royal Giant</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#47 Wall Breakers</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#48 Zap</span><span class="value">6x</span></li>
+          <li class="card-item"><span class="name">#49 Goblin Drill</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#50 Hunter</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#51 Ice Wizard</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#52 Lumberjack</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#53 Mega Minion</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#54 Night Witch</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#55 Royal Hogs</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#56 Skeleton Barrel</span><span class="value">5x</span></li>
+          <li class="card-item"><span class="name">#57 Balloon</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#58 Bats</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#59 Bowler</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#60 Fisherman</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#61 Giant</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#62 Goblin Cage</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#63 Goblin Gang</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#64 Goblins</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#65 Golden Knight</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#66 Magic Archer</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#67 Mother Witch</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#68 Prince</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#69 Royal Ghost</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#70 Skeleton King</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#71 Zappies</span><span class="value">4x</span></li>
+          <li class="card-item"><span class="name">#72 Archer Queen</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#73 Bandit</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#74 Berserker</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#75 Dark Prince</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#76 Earthquake</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#77 Fire Spirit</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#78 Graveyard</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#79 Ice Golem</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#80 Monk</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#81 Tornado</span><span class="value">3x</span></li>
+          <li class="card-item"><span class="name">#82 Bomber</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#83 Electro Dragon</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#84 Flying Machine</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#85 Freeze</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#86 Inferno Dragon</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#87 Lava Hound</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#88 Mighty Miner</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#89 Miner</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#90 Minion Horde</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#91 Mirror</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#92 Ram Rider</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#93 Royal Recruits</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#94 Sparky</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#95 Three Musketeers</span><span class="value">2x</span></li>
+          <li class="card-item"><span class="name">#96 Barbarians</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#97 Boss Bandit</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#98 Cannon Cart</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#99 Clone</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#100 Elite Barbarians</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#101 Giant Skeleton</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#102 Goblin Curse</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#103 Goblin Giant</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#104 Guards</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#105 Heal Spirit</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#106 Little Prince</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#107 Mortar</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#108 Rune Giant</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#109 Skeleton Dragons</span><span class="value">1x</span></li>
+          <li class="card-item"><span class="name">#110 Spear Goblins</span><span class="value">1x</span></li>
+        </ul>
+      </article>
+
+      <article class="panel">
+        <h2>Combos & Arcehtypes</h2>
+        <div class="archetype-grid">
+          <div class="archetype">
+            <h3>Bait Cycle</h3>
+            <p>Most frequent style. Barrel pressure + cheap defense conversion.</p>
+          </div>
+          <div class="archetype">
+            <h3>Hog Cycle</h3>
+            <p>Fast chip pattern with Cannon, Fireball, and low-cost support cards.</p>
+          </div>
+          <div class="archetype">
+            <h3>Control</h3>
+            <p>Log, Poison, Furnace, and defensive buildings show strong consistency.</p>
+          </div>
+          <div class="archetype">
+            <h3>Beatdown</h3>
+            <p>Golem and Lava variants appear as heavy options in your top picks.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel best-deck-panel">
+        <h2>Best Deck</h2>
+        <div class="deck-meta">
+          <span>Rank: #1</span>
+          <span>Frequency: 884</span>
+          <span>Avg Elixir: 2.88</span>
+          <span>Battle Type Example: trail</span>
+        </div>
+        <ul class="deck-list" style="margin-top: 12px;">
+          <li class="deck-card"><span class="name">?</span></li>
+          <li class="deck-card"><span class="name">?</span></li>
+          <li class="deck-card"><span class="name">?</span></li>
+          <li class="deck-card"><span class="name">?</span></li>
+          <li class="deck-card"><span class="name">?</span></li>
+          <li class="deck-card"><span class="name">?</span></li>
+          <li class="deck-card"><span class="name">?</span></li>
+          <li class="deck-card"><span class="name">?</span></li>
+        </ul>
+      </article>
+    </section>
+
+    <p class="footer-note">Draft UI for analysis dashboard styling.</p>
+  </main>
+</body>
+</html>
