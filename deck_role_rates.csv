@@ -1,0 +1,101 @@
+rank,frequency,deck,count_BIGSPELL,count_BUILDING,count_CYCLE,count_DPS,count_MINITANK,count_RANGER,count_SMALLSPELL,count_SWARM,count_TANK,count_UNKNOWN,count_WINCON,rate_BIGSPELL,rate_BUILDING,rate_CYCLE,rate_DPS,rate_MINITANK,rate_RANGER,rate_SMALLSPELL,rate_SWARM,rate_TANK,rate_UNKNOWN,rate_WINCON
+1,884,Goblin Barrel | Rascals | Dart Goblin | The Log | Princess | Vines | Electro Spirit | Knight,0,0,1,0,2,2,2,0,0,0,1,0.0,0.0,0.125,0.0,0.25,0.25,0.25,0.0,0.0,0.0,0.125
+2,97,Cannon | Musketeer | Ice Golem | Hog Rider | Fireball | Ice Spirit | Skeletons | The Log,1,1,2,0,1,1,1,0,0,0,1,0.125,0.125,0.25,0.0,0.125,0.125,0.125,0.0,0.0,0.0,0.125
+3,86,Fireball | Goblin Drill | Rocket | P.E.K.K.A | Rage | Inferno Tower | Goblin Barrel | Royal Delivery,3,1,0,0,0,0,1,0,1,0,2,0.375,0.125,0.0,0.0,0.0,0.0,0.125,0.0,0.125,0.0,0.25
+4,59,Goblin Barrel | Goblin Demolisher | Knight | Vines | Rascals | Furnace | The Log | Tombstone,0,1,0,0,2,2,2,0,0,0,1,0.0,0.125,0.0,0.0,0.25,0.25,0.25,0.0,0.0,0.0,0.125
+5,58,Tesla | Goblin Barrel | Minion Horde | Arrows | Sparky | Clone | Skeleton Army | Giant Skeleton,0,1,0,0,0,0,2,2,1,0,2,0.0,0.125,0.0,0.0,0.0,0.0,0.25,0.25,0.125,0.0,0.25
+6,48,Golem | Goblin Barrel | Baby Dragon | Electro Wizard | Vines | Furnace | Electro Spirit | The Log,0,0,1,0,1,2,2,0,0,0,2,0.0,0.0,0.125,0.0,0.125,0.25,0.25,0.0,0.0,0.0,0.25
+7,40,Goblin Drill | Goblin Barrel | Inferno Tower | Rocket | Royal Delivery | Giant Snowball | P.E.K.K.A | Fireball,3,1,0,0,0,0,1,0,1,0,2,0.375,0.125,0.0,0.0,0.0,0.0,0.125,0.0,0.125,0.0,0.25
+8,35,Knight | Dart Goblin | Princess | Goblin Barrel | Ice Spirit | Suspicious Bush | Vines | Furnace,0,0,1,0,1,3,1,0,0,0,2,0.0,0.0,0.125,0.0,0.125,0.375,0.125,0.0,0.0,0.0,0.25
+9,35,Goblin Barrel | Knight | Dart Goblin | The Log | Princess | Suspicious Bush | Electro Spirit | Vines,0,0,1,0,1,2,2,0,0,0,2,0.0,0.0,0.125,0.0,0.125,0.25,0.25,0.0,0.0,0.0,0.25
+10,32,Mega Knight | Wall Breakers | Archer Queen | Prince | Arrows | Bandit | Goblin Gang | Bats,0,0,0,2,0,1,1,2,1,0,1,0.0,0.0,0.0,0.25,0.0,0.125,0.125,0.25,0.125,0.0,0.125
+11,32,Inferno Dragon | Valkyrie | Balloon | Mega Minion | Tombstone | Arrows | Lava Hound | Lightning,1,1,0,2,1,0,1,0,0,0,2,0.125,0.125,0.0,0.25,0.125,0.0,0.125,0.0,0.0,0.0,0.25
+12,32,Ice Spirit | Electro Spirit | The Log | Fireball | Furnace | Knight | Barbarian Hut | X-Bow,1,1,2,0,1,1,1,0,0,0,1,0.125,0.125,0.25,0.0,0.125,0.125,0.125,0.0,0.0,0.0,0.125
+13,31,Poison | The Log | Musketeer | Electro Wizard | Tombstone | Night Witch | Royal Giant | Knight,1,1,0,1,1,2,1,0,0,0,1,0.125,0.125,0.0,0.125,0.125,0.25,0.125,0.0,0.0,0.0,0.125
+14,31,Lumberjack | Firecracker | Barbarian Barrel | P.E.K.K.A | Vines | Ice Wizard | Tornado | Balloon,0,0,0,1,0,2,3,0,1,0,1,0.0,0.0,0.0,0.125,0.0,0.25,0.375,0.0,0.125,0.0,0.125
+15,31,Valkyrie | Lumberjack | Golden Knight | Elite Barbarians | Minions | Hog Rider | Mother Witch | Mini P.E.K.K.A,0,0,0,4,1,1,0,1,0,0,1,0.0,0.0,0.0,0.5,0.125,0.125,0.0,0.125,0.0,0.0,0.125
+16,31,Musketeer | Cannon | Fireball | Knight | The Log | Skeletons | Ice Spirit | Hog Rider,1,1,2,0,1,1,1,0,0,0,1,0.125,0.125,0.25,0.0,0.125,0.125,0.125,0.0,0.0,0.0,0.125
+17,31,Archers | Witch | Skeleton King | Mini P.E.K.K.A | Skeleton Army | Princess | Mega Knight | Goblin Barrel,0,0,0,1,1,3,0,1,1,0,1,0.0,0.0,0.0,0.125,0.125,0.375,0.0,0.125,0.125,0.0,0.125
+18,31,Royal Giant | Furnace | Musketeer | Archer Queen | Witch | Guards | Mega Knight | Inferno Tower,0,1,0,0,0,4,0,1,1,0,1,0.0,0.125,0.0,0.0,0.0,0.5,0.0,0.125,0.125,0.0,0.125
+19,31,Mega Knight | Furnace | Mighty Miner | Firecracker | Wall Breakers | Arrows | Goblin Gang | Skeleton Barrel,0,0,0,0,1,2,1,1,1,0,2,0.0,0.0,0.0,0.0,0.125,0.25,0.125,0.125,0.125,0.0,0.25
+20,31,Minions | Skeleton Army | Lightning | Balloon | Fire Spirit | Lava Hound | Tombstone | Arrows,1,1,1,0,0,0,1,2,0,0,2,0.125,0.125,0.125,0.0,0.0,0.0,0.125,0.25,0.0,0.0,0.25
+21,31,Barbarian Hut | Royal Delivery | Dart Goblin | Electro Spirit | Zappies | Vines | Witch | Goblin Demolisher,1,1,1,0,0,4,1,0,0,0,0,0.125,0.125,0.125,0.0,0.0,0.5,0.125,0.0,0.0,0.0,0.0
+22,30,Firecracker | Bats | Skeletons | Mini P.E.K.K.A | The Log | Earthquake | Ice Golem | Hog Rider,1,0,1,1,1,1,1,1,0,0,1,0.125,0.0,0.125,0.125,0.125,0.125,0.125,0.125,0.0,0.0,0.125
+23,30,Mega Knight | Witch | Inferno Tower | Arrows | Hog Rider | Firecracker | Sparky | Minions,0,1,0,0,0,2,1,1,1,0,2,0.0,0.125,0.0,0.0,0.0,0.25,0.125,0.125,0.125,0.0,0.25
+24,30,Witch | Inferno Dragon | Archer Queen | The Log | Fireball | Minions | Golem | Tombstone,1,1,0,1,0,2,1,1,0,0,1,0.125,0.125,0.0,0.125,0.0,0.25,0.125,0.125,0.0,0.0,0.125
+25,30,Knight | Zap | Mini P.E.K.K.A | Tornado | Ice Wizard | Minions | Hog Rider | Fireball,1,0,0,1,1,1,2,1,0,0,1,0.125,0.0,0.0,0.125,0.125,0.125,0.25,0.125,0.0,0.0,0.125
+26,30,Executioner | Mortar | Knight | Minions | Hog Rider | Bowler | Arrows | Freeze,1,0,0,0,1,2,1,1,0,0,2,0.125,0.0,0.0,0.0,0.125,0.25,0.125,0.125,0.0,0.0,0.25
+27,29,The Log | Goblin Barrel | Night Witch | Mega Knight | Tombstone | Wizard | Vines | Giant Snowball,0,1,0,1,0,1,3,0,1,0,1,0.0,0.125,0.0,0.125,0.0,0.125,0.375,0.0,0.125,0.0,0.125
+28,29,Giant | Knight | Musketeer | Fireball | The Log | Baby Dragon | Electro Spirit | Tombstone,1,1,1,0,2,1,1,0,0,0,1,0.125,0.125,0.125,0.0,0.25,0.125,0.125,0.0,0.0,0.0,0.125
+29,29,Royal Hogs | Cannon | Musketeer | Knight | The Log | Ice Spirit | Fireball | Skeletons,1,1,2,0,1,1,1,0,0,0,1,0.125,0.125,0.25,0.0,0.125,0.125,0.125,0.0,0.0,0.0,0.125
+30,29,Hunter | Suspicious Bush | Dart Goblin | The Log | Giant Snowball | X-Bow | Wizard | Golem,0,0,0,1,0,2,2,0,0,0,3,0.0,0.0,0.0,0.125,0.0,0.25,0.25,0.0,0.0,0.0,0.375
+31,28,Valkyrie | Lumberjack | Mega Minion | Tombstone | Balloon | Electro Wizard | Zap | Arrows,0,1,0,2,1,1,2,0,0,0,1,0.0,0.125,0.0,0.25,0.125,0.125,0.25,0.0,0.0,0.0,0.125
+32,28,Executioner | Witch | Poison | Vines | Graveyard | Electro Spirit | The Log | Berserker,1,0,1,1,0,2,2,0,0,0,1,0.125,0.0,0.125,0.125,0.0,0.25,0.25,0.0,0.0,0.0,0.125
+33,27,Bats | Wizard | Giant | Bomber | Rage | Bandit | Fireball | Minion Horde,1,0,0,1,0,2,1,2,0,0,1,0.125,0.0,0.0,0.125,0.0,0.25,0.125,0.25,0.0,0.0,0.125
+34,27,Mega Knight | Firecracker | Zap | Tesla | Skeleton Army | Mega Minion | Hog Rider | Princess,0,1,0,1,0,2,1,1,1,0,1,0.0,0.125,0.0,0.125,0.0,0.25,0.125,0.125,0.125,0.0,0.125
+35,27,Goblin Drill | Witch | Barbarian Hut | Poison | Dart Goblin | Goblin Hut | The Log | Tombstone,1,3,0,0,0,2,1,0,0,0,1,0.125,0.375,0.0,0.0,0.0,0.25,0.125,0.0,0.0,0.0,0.125
+36,26,Graveyard | Poison | Baby Dragon | Royal Delivery | Barbarian Hut | Ice Wizard | Vines | Knight,2,1,0,0,2,1,1,0,0,0,1,0.25,0.125,0.0,0.0,0.25,0.125,0.125,0.0,0.0,0.0,0.125
+37,26,Royal Hogs | Royal Ghost | Ice Golem | Three Musketeers | Skeletons | Hunter | Barbarian Barrel | Heal Spirit,0,0,2,2,1,0,1,0,0,0,2,0.0,0.0,0.25,0.25,0.125,0.0,0.125,0.0,0.0,0.0,0.25
+38,26,Goblin Barrel | Goblin Demolisher | Furnace | The Log | Princess | Suspicious Bush | Electro Spirit | Poison,1,0,1,0,0,3,1,0,0,0,2,0.125,0.0,0.125,0.0,0.0,0.375,0.125,0.0,0.0,0.0,0.25
+39,26,Valkyrie | Executioner | Electro Wizard | Ram Rider | Zap | Goblin Gang | Inferno Tower | The Log,0,1,0,0,1,2,2,1,0,0,1,0.0,0.125,0.0,0.0,0.125,0.25,0.25,0.125,0.0,0.0,0.125
+40,25,Mother Witch | Electro Wizard | Baby Dragon | Mega Knight | Musketeer | Goblin Barrel | Poison | Barbarian Hut,1,1,0,0,1,3,0,0,1,0,1,0.125,0.125,0.0,0.0,0.125,0.375,0.0,0.0,0.125,0.0,0.125
+41,25,Golem | Princess | Dart Goblin | Baby Dragon | Night Witch | Royal Delivery | Ice Wizard | Vines,1,0,0,1,1,3,1,0,0,0,1,0.125,0.0,0.0,0.125,0.125,0.375,0.125,0.0,0.0,0.0,0.125
+42,24,Barbarian Hut | Golem | Dart Goblin | The Log | Poison | Vines | Witch | Furnace,1,1,0,0,0,3,2,0,0,0,1,0.125,0.125,0.0,0.0,0.0,0.375,0.25,0.0,0.0,0.0,0.125
+43,24,Royal Ghost | Wizard | Mega Minion | P.E.K.K.A | Hog Rider | Zap | Skeletons | Arrows,0,0,1,2,0,1,2,0,1,0,1,0.0,0.0,0.125,0.25,0.0,0.125,0.25,0.0,0.125,0.0,0.125
+44,24,Golem | Goblin Demolisher | Night Witch | Electro Wizard | Poison | Vines | The Log | Furnace,1,0,0,1,0,3,2,0,0,0,1,0.125,0.0,0.0,0.125,0.0,0.375,0.25,0.0,0.0,0.0,0.125
+45,24,Goblin Drill | Tesla | Magic Archer | Goblins | Poison | Tornado | Knight | The Log,1,1,1,0,1,1,2,0,0,0,1,0.125,0.125,0.125,0.0,0.125,0.125,0.25,0.0,0.0,0.0,0.125
+46,24,Firecracker | Mega Knight | Valkyrie | Knight | Arrows | Hog Rider | Witch | Skeleton Army,0,0,0,0,2,2,1,1,1,0,1,0.0,0.0,0.0,0.0,0.25,0.25,0.125,0.125,0.125,0.0,0.125
+47,24,Electro Spirit | Giant Snowball | Goblin Demolisher | Berserker | Ice Spirit | Poison | Suspicious Bush | The Log,1,0,2,1,0,1,2,0,0,0,1,0.125,0.0,0.25,0.125,0.0,0.125,0.25,0.0,0.0,0.0,0.125
+48,23,Skeleton Barrel | Skeleton Army | Skeleton King | Dart Goblin | Vines | Mother Witch | Fire Spirit | Suspicious Bush,0,0,1,0,1,2,1,1,0,0,2,0.0,0.0,0.125,0.0,0.125,0.25,0.125,0.125,0.0,0.0,0.25
+49,23,Valkyrie | Goblin Barrel | Musketeer | Mini P.E.K.K.A | Princess | Skeleton Army | Baby Dragon | Mirror,0,0,0,1,2,2,0,1,0,1,1,0.0,0.0,0.0,0.125,0.25,0.25,0.0,0.125,0.0,0.125,0.125
+50,22,Monk | Skeleton Dragons | Hunter | Electro Dragon | Goblin Hut | Archers | Three Musketeers | Golden Knight,0,1,0,2,1,3,0,0,0,0,1,0.0,0.125,0.0,0.25,0.125,0.375,0.0,0.0,0.0,0.0,0.125
+51,22,Goblin Barrel | Tombstone | Ice Spirit | Suspicious Bush | Vines | Rocket | P.E.K.K.A | The Log,1,1,1,0,0,0,2,0,1,0,2,0.125,0.125,0.125,0.0,0.0,0.0,0.25,0.0,0.125,0.0,0.25
+52,22,Goblin Cage | Royal Giant | Mega Minion | Golden Knight | Bomber | Electro Spirit | The Log | Lightning,1,1,1,2,0,1,1,0,0,0,1,0.125,0.125,0.125,0.25,0.0,0.125,0.125,0.0,0.0,0.0,0.125
+53,22,Electro Wizard | Baby Dragon | Dart Goblin | The Log | Musketeer | Vines | Furnace | X-Bow,0,0,0,0,1,4,2,0,0,0,1,0.0,0.0,0.0,0.0,0.125,0.5,0.25,0.0,0.0,0.0,0.125
+54,22,Goblin Demolisher | Rascals | Dart Goblin | Poison | The Log | Barbarian Hut | Ice Spirit | Knight,1,1,1,0,2,2,1,0,0,0,0,0.125,0.125,0.125,0.0,0.25,0.25,0.125,0.0,0.0,0.0,0.0
+55,22,Valkyrie | Lumberjack | Wizard | Princess | Miner | Prince | Electro Wizard | Fireball,1,0,0,2,1,3,0,0,0,0,1,0.125,0.0,0.0,0.25,0.125,0.375,0.0,0.0,0.0,0.0,0.125
+56,21,Witch | Mega Knight | Magic Archer | Fireball | Electro Dragon | Bowler | Mirror | Hog Rider,1,0,0,0,0,4,0,0,1,1,1,0.125,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.125,0.125,0.125
+57,21,Goblin Barrel | Goblin Demolisher | Dart Goblin | The Log | Witch | Poison | X-Bow | Mega Knight,1,0,0,0,0,3,1,0,1,0,2,0.125,0.0,0.0,0.0,0.0,0.375,0.125,0.0,0.125,0.0,0.25
+58,21,Royal Recruits | Royal Hogs | Golden Knight | Zappies | Goblin Cage | Arrows | Barbarian Barrel | Flying Machine,0,1,0,1,0,2,2,0,0,0,2,0.0,0.125,0.0,0.125,0.0,0.25,0.25,0.0,0.0,0.0,0.25
+59,21,Mega Knight | Valkyrie | Wizard | Archers | Witch | Hog Rider | Bats | Arrows,0,0,0,0,1,3,1,1,1,0,1,0.0,0.0,0.0,0.0,0.125,0.375,0.125,0.125,0.125,0.0,0.125
+60,20,Goblin Barrel | Skeleton Army | Valkyrie | The Log | Dart Goblin | Wall Breakers | Ice Spirit | Cannon,0,1,1,0,1,1,1,1,0,0,2,0.0,0.125,0.125,0.0,0.125,0.125,0.125,0.125,0.0,0.0,0.25
+61,20,Princess | Vines | Rascals | The Log | Ice Spirit | Goblin Barrel | Goblin Demolisher | Dart Goblin,0,0,1,0,1,3,2,0,0,0,1,0.0,0.0,0.125,0.0,0.125,0.375,0.25,0.0,0.0,0.0,0.125
+62,20,Firecracker | Royal Hogs | Musketeer | Skeletons | Fire Spirit | Tesla | Earthquake | The Log,1,1,2,0,0,2,1,0,0,0,1,0.125,0.125,0.25,0.0,0.0,0.25,0.125,0.0,0.0,0.0,0.125
+63,20,Barbarian Hut | Tombstone | Goblin Hut | The Log | Witch | Zappies | Knight | Rocket,1,3,0,0,1,2,1,0,0,0,0,0.125,0.375,0.0,0.0,0.125,0.25,0.125,0.0,0.0,0.0,0.0
+64,20,Archers | Goblin Giant | Little Prince | Goblins | Fisherman | Bowler | Lightning | Rage,1,1,1,0,0,3,1,0,0,0,1,0.125,0.125,0.125,0.0,0.0,0.375,0.125,0.0,0.0,0.0,0.125
+65,20,Goblin Barrel | Rascals | Dart Goblin | Tombstone | P.E.K.K.A | Vines | Witch | Knight,0,1,0,0,2,2,1,0,1,0,1,0.0,0.125,0.0,0.0,0.25,0.25,0.125,0.0,0.125,0.0,0.125
+66,20,P.E.K.K.A | Furnace | The Log | Poison | Night Witch | Ram Rider | Vines | Electro Wizard,1,0,0,1,0,2,2,0,1,0,1,0.125,0.0,0.0,0.125,0.0,0.25,0.25,0.0,0.125,0.0,0.125
+67,19,Lumberjack | P.E.K.K.A | Wizard | Goblin Curse | Vines | Electro Wizard | Prince | Arrows,0,0,0,2,0,2,3,0,1,0,0,0.0,0.0,0.0,0.25,0.0,0.25,0.375,0.0,0.125,0.0,0.0
+68,19,Goblin Barrel | Archers | Knight | Skeleton Barrel | Ice Spirit | Ice Wizard | Royal Delivery | The Log,1,0,1,0,1,2,1,0,0,0,2,0.125,0.0,0.125,0.0,0.125,0.25,0.125,0.0,0.0,0.0,0.25
+69,19,Electro Spirit | Berserker | Knight | Vines | Rage | Musketeer | X-Bow | Fireball,1,0,1,1,1,1,2,0,0,0,1,0.125,0.0,0.125,0.125,0.125,0.125,0.25,0.0,0.0,0.0,0.125
+70,18,Royal Hogs | Skeleton Army | Skeleton King | Magic Archer | Tesla | Minions | Arrows | Dark Prince,0,1,0,0,2,1,1,2,0,0,1,0.0,0.125,0.0,0.0,0.25,0.125,0.125,0.25,0.0,0.0,0.125
+71,18,Witch | Knight | Rage | Vines | Royal Delivery | Dart Goblin | Giant | Graveyard,1,0,0,0,1,2,2,0,0,0,2,0.125,0.0,0.0,0.0,0.125,0.25,0.25,0.0,0.0,0.0,0.25
+72,18,Wall Breakers | Cannon | Mighty Miner | Miner | Furnace | Arrows | Skeleton Army | Hog Rider,0,1,0,0,1,1,1,1,0,0,3,0.0,0.125,0.0,0.0,0.125,0.125,0.125,0.125,0.0,0.0,0.375
+73,18,Firecracker | Mega Knight | Spear Goblins | Goblin Gang | Goblin Barrel | Mini P.E.K.K.A | Cannon | Wall Breakers,0,1,1,1,0,1,0,1,1,0,2,0.0,0.125,0.125,0.125,0.0,0.125,0.0,0.125,0.125,0.0,0.25
+74,18,Skeleton Barrel | Skeleton Army | Goblins | Skeleton King | Mother Witch | Suspicious Bush | Dart Goblin | Vines,0,0,1,0,1,2,1,1,0,0,2,0.0,0.0,0.125,0.0,0.125,0.25,0.125,0.125,0.0,0.0,0.25
+75,18,Witch | Mega Knight | Mini P.E.K.K.A | Firecracker | Prince | Arrows | Bandit | Magic Archer,0,0,0,3,0,3,1,0,1,0,0,0.0,0.0,0.0,0.375,0.0,0.375,0.125,0.0,0.125,0.0,0.0
+76,17,Furnace | Electro Spirit | Giant Snowball | Tombstone | Executioner | Rune Giant | Rage | Goblin Hut,0,2,1,0,0,2,2,0,1,0,0,0.0,0.25,0.125,0.0,0.0,0.25,0.25,0.0,0.125,0.0,0.0
+77,17,Mega Knight | Barbarians | Monk | Wizard | P.E.K.K.A | Electro Wizard | Lightning | Arrows,1,0,0,0,1,2,1,1,2,0,0,0.125,0.0,0.0,0.0,0.125,0.25,0.125,0.125,0.25,0.0,0.0
+78,17,Poison | P.E.K.K.A | Goblin Demolisher | The Log | Musketeer | Wizard | Barbarian Hut | Knight,1,1,0,0,1,3,1,0,1,0,0,0.125,0.125,0.0,0.0,0.125,0.375,0.125,0.0,0.125,0.0,0.0
+79,17,Archers | Tesla | Knight | Fireball | X-Bow | Skeletons | Electro Spirit | The Log,1,1,2,0,1,1,1,0,0,0,1,0.125,0.125,0.25,0.0,0.125,0.125,0.125,0.0,0.0,0.0,0.125
+80,17,Royal Giant | Hunter | Royal Ghost | Skeletons | Electro Spirit | Lightning | Fisherman | The Log,1,1,2,2,0,0,1,0,0,0,1,0.125,0.125,0.25,0.25,0.0,0.0,0.125,0.0,0.0,0.0,0.125
+81,17,Goblin Barrel | Rascals | Dart Goblin | The Log | Princess | Vines | Poison | Knight,1,0,0,0,2,2,2,0,0,0,1,0.125,0.0,0.0,0.0,0.25,0.25,0.25,0.0,0.0,0.0,0.125
+82,17,Firecracker | Tesla | Knight | Hog Rider | Royal Delivery | Earthquake | The Log | Skeletons,2,1,1,0,1,1,1,0,0,0,1,0.25,0.125,0.125,0.0,0.125,0.125,0.125,0.0,0.0,0.0,0.125
+83,17,Dart Goblin | Wall Breakers | Monk | Goblin Barrel | Ice Spirit | Dark Prince | Cannon Cart | The Log,0,0,1,0,2,2,1,0,0,0,2,0.0,0.0,0.125,0.0,0.25,0.25,0.125,0.0,0.0,0.0,0.25
+84,17,The Log | Electro Wizard | Dart Goblin | Poison | Goblin Barrel | Vines | Golem | Knight,1,0,0,0,1,2,2,0,0,0,2,0.125,0.0,0.0,0.0,0.125,0.25,0.25,0.0,0.0,0.0,0.25
+85,17,Giant Snowball | Witch | Boss Bandit | Goblins | Firecracker | Bowler | Hog Rider | Barbarian Barrel,0,0,1,0,0,3,2,0,1,0,1,0.0,0.0,0.125,0.0,0.0,0.375,0.25,0.0,0.125,0.0,0.125
+86,17,Mega Knight | Dart Goblin | Mini P.E.K.K.A | Musketeer | Knight | Zap | Witch | P.E.K.K.A,0,0,0,1,1,3,1,0,2,0,0,0.0,0.0,0.0,0.125,0.125,0.375,0.125,0.0,0.25,0.0,0.0
+87,16,Rage | X-Bow | Dart Goblin | Goblin Demolisher | Electro Wizard | Vines | Executioner | Knight,0,0,0,0,1,4,2,0,0,0,1,0.0,0.0,0.0,0.0,0.125,0.5,0.25,0.0,0.0,0.0,0.125
+88,16,Royal Giant | Rascals | Dart Goblin | The Log | Vines | Inferno Tower | Electro Spirit | Fisherman,0,2,1,0,1,1,2,0,0,0,1,0.0,0.25,0.125,0.0,0.125,0.125,0.25,0.0,0.0,0.0,0.125
+89,16,Goblin Demolisher | X-Bow | Dart Goblin | The Log | Golem | Vines | Witch | Knight,0,0,0,0,1,3,2,0,0,0,2,0.0,0.0,0.0,0.0,0.125,0.375,0.25,0.0,0.0,0.0,0.25
+90,16,Archers | Royal Recruits | Mini P.E.K.K.A | Barbarian Barrel | Fireball | Vines | Flying Machine | Goblin Cage,1,1,0,1,0,2,2,0,0,0,1,0.125,0.125,0.0,0.125,0.0,0.25,0.25,0.0,0.0,0.0,0.125
+91,16,Electro Wizard | Golem | The Log | Rage | Tombstone | Poison | Zappies | Goblin Barrel,1,1,0,0,0,2,2,0,0,0,2,0.125,0.125,0.0,0.0,0.0,0.25,0.25,0.0,0.0,0.0,0.25
+92,16,Goblin Hut | Furnace | Dart Goblin | Vines | Goblin Demolisher | Electro Wizard | Executioner | Barbarian Hut,0,2,0,0,0,5,1,0,0,0,0,0.0,0.25,0.0,0.0,0.0,0.625,0.125,0.0,0.0,0.0,0.0
+93,15,Goblin Demolisher | Knight | Baby Dragon | The Log | Furnace | Vines | Rocket | Witch,1,0,0,0,2,3,2,0,0,0,0,0.125,0.0,0.0,0.0,0.25,0.375,0.25,0.0,0.0,0.0,0.0
+94,15,P.E.K.K.A | Goblin Barrel | Goblin Drill | Giant Snowball | Inferno Tower | Vines | Rocket | The Log,1,1,0,0,0,0,3,0,1,0,2,0.125,0.125,0.0,0.0,0.0,0.0,0.375,0.0,0.125,0.0,0.25
+95,15,Musketeer | Electro Wizard | Vines | The Log | Rascals | Mega Knight | Ice Spirit | Suspicious Bush,0,0,1,0,1,2,2,0,1,0,1,0.0,0.0,0.125,0.0,0.125,0.25,0.25,0.0,0.125,0.0,0.125
+96,15,Golem | Witch | Dart Goblin | The Log | Goblin Barrel | X-Bow | Electro Spirit | Knight,0,0,1,0,1,2,1,0,0,0,3,0.0,0.0,0.125,0.0,0.125,0.25,0.125,0.0,0.0,0.0,0.375
+97,15,Royal Giant | Royal Ghost | Hunter | Fisherman | Fireball | Skeletons | Electro Spirit | Barbarian Barrel,1,1,2,2,0,0,1,0,0,0,1,0.125,0.125,0.25,0.25,0.0,0.0,0.125,0.0,0.0,0.0,0.125
+98,15,Mega Knight | Skeleton Barrel | Ice Spirit | Skeletons | Goblin Hut | Barbarian Barrel | Dart Goblin | The Log,0,1,2,0,0,1,2,0,1,0,1,0.0,0.125,0.25,0.0,0.0,0.125,0.25,0.0,0.125,0.0,0.125
+99,15,Goblin Cage | Giant | Baby Dragon | Dark Prince | Goblin Barrel | Freeze | Witch | Electro Spirit,1,1,1,0,2,1,0,0,0,0,2,0.125,0.125,0.125,0.0,0.25,0.125,0.0,0.0,0.0,0.0,0.25
+100,15,Goblin Barrel | Rascals | Dart Goblin | The Log | Suspicious Bush | Royal Delivery | Electro Spirit | Knight,1,0,1,0,2,1,1,0,0,0,2,0.125,0.0,0.125,0.0,0.25,0.125,0.125,0.0,0.0,0.0,0.25

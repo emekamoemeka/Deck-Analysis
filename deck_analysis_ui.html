@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -217,11 +217,28 @@
       background: linear-gradient(165deg, rgba(10, 23, 13, 0.95), rgba(5, 11, 7, 0.95));
     }
 
+    .deck-card-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 8px;
+    }
+
     .deck-card .name {
-      font-size: 2rem;
-      line-height: 1;
+      font-size: clamp(1rem, 1.7vw, 1.24rem);
+      line-height: 1.2;
       color: var(--accent-soft);
       text-shadow: 0 0 12px rgba(0, 255, 153, 0.25);
+    }
+
+    .deck-card .role {
+      font-size: clamp(0.95rem, 1.5vw, 1.08rem);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      opacity: 0.9;
+      font-weight: 700;
     }
 
     .card-item:hover,
@@ -241,6 +258,19 @@
       font-weight: 700;
       font-size: 1.08rem;
       white-space: nowrap;
+    }
+
+    .role-inline {
+      display: inline-block;
+      margin-right: 8px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid rgba(0, 255, 153, 0.38);
+      color: #b8ffcb;
+      font-size: 0.76rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      vertical-align: middle;
     }
 
     .archetype-grid {
@@ -355,7 +385,7 @@
         <h1>Deck Analysis</h1>
       </div>
       <p class="subtitle">Performance snapshot from your top 100 liked decks.</p>
-      <div class="header-meta">local debug • stealth mode</div>
+      <div class="header-meta">local debug ΓÇó stealth mode</div>
     </section>
 
     <section class="layout">
@@ -506,19 +536,154 @@
           <span>Battle Type Example: trail</span>
         </div>
         <ul class="deck-list" style="margin-top: 12px;">
-          <li class="deck-card"><span class="name">?</span></li>
-          <li class="deck-card"><span class="name">?</span></li>
-          <li class="deck-card"><span class="name">?</span></li>
-          <li class="deck-card"><span class="name">?</span></li>
-          <li class="deck-card"><span class="name">?</span></li>
-          <li class="deck-card"><span class="name">?</span></li>
-          <li class="deck-card"><span class="name">?</span></li>
-          <li class="deck-card"><span class="name">?</span></li>
+          <li class="deck-card"><div class="deck-card-content"><span class="role">RANGER</span></div></li>
+          <li class="deck-card"><div class="deck-card-content"><span class="role">RANGER</span></div></li>
+          <li class="deck-card"><div class="deck-card-content"><span class="role">SMALLSPELL</span></div></li>
+          <li class="deck-card"><div class="deck-card-content"><span class="role">SMALLSPELL</span></div></li>
+          <li class="deck-card"><div class="deck-card-content"><span class="role">BIGSPELL</span></div></li>
+          <li class="deck-card"><div class="deck-card-content"><span class="role">CYCLE</span></div></li>
+          <li class="deck-card"><div class="deck-card-content"><span class="role">MINITANK</span></div></li>
+          <li class="deck-card"><div class="deck-card-content"><span class="role">WINCON</span></div></li>
         </ul>
       </article>
     </section>
 
     <p class="footer-note">Draft UI for analysis dashboard styling.</p>
   </main>
+
+  <script>
+    const roleCsv = `Archer Queen RANGER
+Archers RANGER
+Arrows SMALLSPELL
+Baby Dragon MINITANK
+Balloon WINCON
+Bandit DPS
+Barbarian Barrel SMALLSPELL
+Barbarian Hut BUILDING
+Barbarians SWARM
+Bats SWARM
+Berserker DPS
+Bomber RANGER
+Boss Bandit TANK
+Bowler RANGER
+Cannon BUILDING
+Cannon Cart RANGER
+Clone SMALLSPELL
+Dark Prince MINITANK
+Dart Goblin RANGER
+Earthquake BIGSPELL
+Electro Dragon RANGER
+Electro Spirit CYCLE
+Electro Wizard RANGER
+Elite Barbarians DPS
+Executioner RANGER
+Fire Spirit CYCLE
+Fireball BIGSPELL
+Firecracker RANGER
+Fisherman BUILDING
+Flying Machine RANGER
+Freeze BIGSPELL
+Furnace RANGER
+Giant WINCON
+Giant Skeleton TANK
+Giant Snowball SMALLSPELL
+Goblin Barrel WINCON
+Goblin Cage BUILDING
+Goblin Curse SMALLSPELL
+Goblin Demolisher RANGER
+Goblin Drill WINCON
+Goblin Gang SWARM
+Goblin Giant WINCON
+Goblin Hut BUILDING
+Goblins CYCLE
+Golden Knight DPS
+Golem WINCON
+Graveyard WINCON
+Guards SWARM
+Heal Spirit CYCLE
+Hog Rider WINCON
+Hunter DPS
+Ice Golem MINITANK
+Ice Spirit CYCLE
+Ice Wizard RANGER
+Inferno Dragon DPS
+Inferno Tower BUILDING
+Knight MINITANK
+Lava Hound WINCON
+Lightning BIGSPELL
+Little Prince RANGER
+Lumberjack DPS
+Magic Archer RANGER
+Mega Knight TANK
+Mega Minion DPS
+Mighty Miner MINITANK
+Miner WINCON
+Mini P.E.K.K.A DPS
+Minion Horde SWARM
+Minions SWARM
+Mirror UNKNOWN
+Monk MINITANK
+Mortar WINCON
+Mother Witch RANGER
+Musketeer RANGER
+Night Witch DPS
+P.E.K.K.A TANK
+Poison BIGSPELL
+Prince DPS
+Princess RANGER
+Rage SMALLSPELL
+Ram Rider WINCON
+Rascals MINITANK
+Rocket BIGSPELL
+Royal Delivery BIGSPELL
+Royal Ghost DPS
+Royal Giant WINCON
+Royal Hogs WINCON
+Royal Recruits WINCON
+Rune Giant TANK
+Skeleton Army SWARM
+Skeleton Barrel WINCON
+Skeleton Dragons RANGER
+Skeleton King MINITANK
+Skeletons CYCLE
+Sparky WINCON
+Spear Goblins CYCLE
+Suspicious Bush WINCON
+Tesla BUILDING
+The Log SMALLSPELL
+Three Musketeers WINCON
+Tombstone BUILDING
+Tornado SMALLSPELL
+Valkyrie MINITANK
+Vines SMALLSPELL
+Wall Breakers WINCON
+Witch RANGER
+Wizard RANGER
+X-Bow WINCON
+Zap SMALLSPELL
+Zappies RANGER`;
+
+    const roleMap = {};
+    roleCsv.split("\n").forEach((rawLine) => {
+      const line = rawLine.trim();
+      if (!line) return;
+      const parts = line.split(/\s+/);
+      const role = parts[parts.length - 1];
+      const card = parts.slice(0, -1).join(" ");
+      roleMap[card] = role;
+    });
+
+    document.querySelectorAll(".card-list .card-item").forEach((item) => {
+      const nameSpan = item.querySelector(".name");
+      const valueSpan = item.querySelector(".value");
+      if (!nameSpan || !valueSpan || valueSpan.querySelector(".role-inline")) return;
+
+      const fullName = nameSpan.textContent.trim();
+      const cardName = fullName.replace(/^#\d+\s+/, "").trim();
+      const role = roleMap[cardName] || "UNKNOWN";
+      const freq = valueSpan.textContent.trim();
+      valueSpan.innerHTML = `<span class="role-inline">${role}</span> ${freq}`;
+    });
+  </script>
 </body>
 </html>
